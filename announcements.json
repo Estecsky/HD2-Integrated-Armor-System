@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261208224520,
+    "sequence": 20261208233850,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.2 已发布",
-        "body": "转换器现支持同包的 4K／8K 版本选择和普通护甲的材质叠加。修正部分旧模型跑步姿态，首页新增视频教程。选装 DLSS5 仍需 MDL3。"
+        "title": "2.0.2 信标握持补丁",
+        "body": "修复第三人称举起、握住和投出战略配备信标时的右手错位。更新后，请重新生成与当前用法对应的 IAS 引导包，在 Mod 管理器替换、启用并部署，随后重启游戏。现有模型可直接继续使用。"
       },
       "en": {
-        "title": "IAS 2.0.2 released",
-        "body": "Select 4K or 8K variants from one archive and convert numbered material overlays on ordinary armor. Improved running poses on some older models. Optional DLSS5 requires MDL3."
+        "title": "2.0.2 stratagem beacon fix",
+        "body": "Fixed the third-person hand position while holding or throwing a stratagem beacon. Re-export your IAS prerequisite, replace and deploy it in your mod manager, then restart the game. Existing models can be reused."
       },
       "ja": {
-        "title": "IAS 2.0.2 公開",
-        "body": "同梱の 4K／8K 版の選択と旧防具の材質差分の重ね合わせに対応し、一部の旧モデルの走行姿勢を修正しました。DLSS5 には MDL3 が必要です。"
+        "title": "2.0.2 戦略支援ビーコンの修正",
+        "body": "三人称で戦略支援ビーコンを持つ手の位置を修正しました。IAS 前提パックを再出力し、Mod マネージャーで置き換えて適用した後、ゲームを再起動してください。既存モデルは引き続き使用できます。"
       },
       "ko": {
-        "title": "IAS 2.0.2 출시",
-        "body": "한 압축 파일의 4K/8K 선택과 구형 방어구의 재질 패치 조합을 지원합니다. 일부 모델의 달리기 자세를 수정했습니다. DLSS5에는 MDL3가 필요합니다."
+        "title": "2.0.2 스트라타젬 비콘 자세 수정",
+        "body": "3인칭에서 비콘을 들거나 던질 때 오른손의 위치를 수정했습니다. IAS 선행 팩을 다시 내보내고 모드 관리자에서 교체 및 배포한 뒤 게임을 다시 시작하세요. 기존 모델은 그대로 사용할 수 있습니다."
       }
     }
   }
