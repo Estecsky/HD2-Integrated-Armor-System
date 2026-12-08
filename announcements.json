@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261208211349,
+    "sequence": 20261208224520,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.1 已发布",
-        "body": "转换器改进了旧 IAS 骨骼包、互斥配色、旧版 Basic+ 材质和军械库预览的兼容性。更新后请重新生成、替换并部署引导包，再重启游戏。面板默认 F4，可在顶部更改快捷键。"
+        "title": "IAS 2.0.2 已发布",
+        "body": "转换器现支持同包的 4K／8K 版本选择和普通护甲的材质叠加。修正部分旧模型跑步姿态，首页新增视频教程。选装 DLSS5 仍需 MDL3。"
       },
       "en": {
-        "title": "IAS 2.0.1 released",
-        "body": "The converter now handles more legacy IAS rigs, color variants, Basic+ materials and armory previews. Regenerate and redeploy the bootstrap, then restart the game. The panel shortcut defaults to F4 and can be changed in the panel."
+        "title": "IAS 2.0.2 released",
+        "body": "Select 4K or 8K variants from one archive and convert numbered material overlays on ordinary armor. Improved running poses on some older models. Optional DLSS5 requires MDL3."
       },
       "ja": {
-        "title": "IAS 2.0.1 公開",
-        "body": "旧 IAS 骨格・配色差分・旧 Basic+ 素材・武器庫プレビューの変換互換性を改善しました。起動パックを再生成し、置き換えて適用してからゲームを再起動してください。パネルの初期キー F4 は変更できます。"
+        "title": "IAS 2.0.2 公開",
+        "body": "同梱の 4K／8K 版の選択と旧防具の材質差分の重ね合わせに対応し、一部の旧モデルの走行姿勢を修正しました。DLSS5 には MDL3 が必要です。"
       },
       "ko": {
-        "title": "IAS 2.0.1 출시",
-        "body": "구형 IAS 골격, 색상 옵션, 기존 Basic+ 재질과 무기고 미리보기 변환 호환성을 개선했습니다. 부트스트랩을 다시 생성하고 교체·배포한 뒤 게임을 재시작하세요. 패널의 기본 단축키 F4는 변경할 수 있습니다."
+        "title": "IAS 2.0.2 출시",
+        "body": "한 압축 파일의 4K/8K 선택과 구형 방어구의 재질 패치 조합을 지원합니다. 일부 모델의 달리기 자세를 수정했습니다. DLSS5에는 MDL3가 필요합니다."
       }
     }
   }

@@ -2,7 +2,23 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.1**
+当前版本：**2.0.2**
+
+[2.0.2 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.2/HD2-IAS_2.0.2_Setup_x64.exe) · [2.0.2 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.2/HD2-IAS_2.0.2_Offline_Update.zip)
+
+## 本次更新
+
+- 旧 Mod 把完整的 4K 和 8K 版本放在同一个压缩包时，转换前可选择其中一种，保留该版本的护甲、材质和贴图。
+- 普通旧护甲支持按 Patch 编号叠加材质绑定补丁。遇到同一部件含有无法判断如何合并的模型差异，转换器会提示选择所需版本。
+- 修复部分普通旧护甲跨甲后跑步姿态异常、左右手臂不随动作的问题。遇到这类问题，请用原始模型重新转换并替换管理器里的成品。
+- 修复部分头盔引用身体包中的材质和贴图时进游戏变成亮紫色的问题。请用原包重新转换。
+- 首页新增安装步骤和视频教程。更新后的 IAS 自有前置能识别 DLSS5 专用启动包，并在启动日志中提示。启用现有 DLSS5 启动包仍需 MDL3，客户端安装检查会给出切换步骤。仅使用护甲的玩家可继续用原引导包。
+
+## 安装与升级
+
+新安装或从 1.6 升级请运行 EXE。2.0.0 和 2.0.1 可在线更新，也可在「检查与更新」导入离线 ZIP。已正常工作的模型和护甲引导包可继续使用；出现手臂错位、异常跑姿或本次涉及的紫色材质问题的模型，请从原始包重新转换并替换。想看到新的识别提示，请重新导出并部署引导包。现有 DLSS5 启动包仍需 MDL3 才能启用。
+
+## 2.0.1 历史版本
 
 [2.0.1 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.1/HD2-IAS_2.0.1_Setup_x64.exe) · [2.0.1 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.1/HD2-IAS_2.0.1_Offline_Update.zip)
 
