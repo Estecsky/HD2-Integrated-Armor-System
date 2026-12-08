@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261208182717,
+    "sequence": 20261208193304,
     "languages": {
       "zh-CN": {
-        "title": "HD2 综合护甲系统 2.0.0 正式发布",
-        "body": "IAS 2.0 采用原生 Lua 护甲和 F4 面板。1.6 系列用户请从项目 Releases 下载安装器；已安装 2.0 的用户可在客户端检查更新。"
+        "title": "游戏骨架已适配，请重新转换所有 IAS 幻化 Mod",
+        "body": "箭头更新了游戏角色骨架。请先在 IAS 客户端「检查与更新」安装新版，再重新生成你正在使用的 IAS 引导包。用原始模型包重新转换所有用于 IAS 幻化的 Mod；有配套 IAS 骨骼包的，请一并选入。在 Mod 管理器中用新包替换旧引导包和模型包，启用、部署，再重启游戏。只当普通替换使用的 Mod 可照常使用。"
       },
       "en": {
-        "title": "HD2 Integrated Armor System 2.0.0 released",
-        "body": "IAS 2.0 uses native Lua for armor and the F4 panel. Use the 2.0.0 installer to move from 1.6, or check for updates in an existing 2.0 client."
+        "title": "Game skeleton update: reconvert your IAS appearance mods",
+        "body": "Arrowhead updated the character skeleton. Update IAS through Check for updates, then regenerate the IAS bootstrap you use. Reconvert every mod used for IAS appearances from its original model package, including its matching IAS rig package when supplied. Replace the old bootstrap and model packages in your mod manager, enable and deploy them, then restart the game. Ordinary replacement mods used outside IAS can continue as usual."
       },
       "ja": {
-        "title": "HD2 統合アーマーシステム 2.0.0 公開",
-        "body": "装甲と F4 パネルはゲーム内の Lua で動作します。1.6 からの移行にはインストーラーを使用し、2.0 をお使いの場合はクライアントで更新を確認してください。"
+        "title": "ゲームの骨格更新に対応。IAS 外見 Mod を再変換してください",
+        "body": "クライアントで IAS を更新し、使用中の IAS 起動パックを再生成してください。IAS の外見変更に使うすべての Mod を元のモデルパックから再変換し、対応する IAS 骨格パックがあれば一緒に選択してください。Mod 管理ツールで古い起動パックとモデルを置き換え、有効化・適用してからゲームを再起動してください。通常の置き換えだけに使用する Mod はそのまま使えます。"
       },
       "ko": {
-        "title": "HD2 통합 방어구 시스템 2.0.0 출시",
-        "body": "방어구와 F4 패널이 게임 내 Lua로 동작합니다. 1.6 사용자는 설치 프로그램을, 2.0 사용자는 클라이언트 업데이트를 이용하세요."
+        "title": "게임 캐릭터 골격 변경 대응 · IAS 외형 모드를 다시 변환해 주세요",
+        "body": "클라이언트에서 IAS를 업데이트하고 사용 중인 IAS 부트스트랩을 다시 생성하세요. IAS 외형 변경에 사용하는 모든 모드를 원본 모델 패키지로 다시 변환하세요. 전용 IAS 골격 패키지가 있으면 함께 선택하세요. 모드 관리자에서 이전 부트스트랩과 모델 패키지를 교체하고 활성화 및 배포한 뒤 게임을 다시 시작하세요. 일반 교체 용도로만 쓰는 모드는 그대로 사용하면 됩니다."
       }
     }
   }
