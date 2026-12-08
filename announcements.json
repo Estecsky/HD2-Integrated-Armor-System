@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261125230901,
+    "sequence": 20261208182717,
     "languages": {
       "zh-CN": {
-        "title": "综合护甲系统 1.6.5 已发布",
-        "body": "HD2 综合护甲系统 1.6.5 更新日志\n\n【本次修订】\n• 修复大型护甲库在初始化 F4 面板时遇到本地元数据容量上限的问题。\n• 修复窗口模式下切换焦点或重建游戏窗口后 F4 可能失效的问题。\n• 改进 MDL3 前置识别，下载链接旁新增安装教程。\n\n退出游戏，在客户端重新部署护甲系统。\n重新生成系统 data 包，在 Arsenal 中替换旧包并部署。"
+        "title": "HD2 综合护甲系统 2.0.0 正式发布",
+        "body": "IAS 2.0 采用原生 Lua 护甲和 F4 面板。1.6 系列用户请从项目 Releases 下载安装器；已安装 2.0 的用户可在客户端检查更新。"
       },
       "en": {
-        "title": "Integrated Armor System 1.6.5 released",
-        "body": "HD2 Integrated Armor System 1.6.5\n\nRevision\n• Fixed F4 panel initialization for large armor libraries.\n• Fixed F4 input after focus changes or recreation of the game window in windowed mode.\n• Improved MDL3 detection and added installation instructions next to its download link.\n\nExit the game and redeploy the armor system in the client.\nGenerate a new system data package, replace the old one in Arsenal and deploy."
+        "title": "HD2 Integrated Armor System 2.0.0 released",
+        "body": "IAS 2.0 uses native Lua for armor and the F4 panel. Use the 2.0.0 installer to move from 1.6, or check for updates in an existing 2.0 client."
       },
       "ja": {
-        "title": "統合アーマーシステム 1.6.5 公開",
-        "body": "HD2 統合アーマーシステム 1.6.5\n\n今回の修正\n• 大規模なアーマーライブラリで F4 パネルが初期化できない問題を修正しました。\n• ウィンドウモードでのフォーカス変更やウィンドウ再生成後に F4 が反応しなくなる問題を修正しました。\n• MDL3 の検出を改善し、ダウンロードリンクの横にインストール手順を追加しました。\n\nゲームを終了し、クライアントでアーマーシステムを再配置してください。\nシステム data パッケージを再生成し、Arsenal で旧パッケージを置き換えて配置してください。"
+        "title": "HD2 統合アーマーシステム 2.0.0 公開",
+        "body": "装甲と F4 パネルはゲーム内の Lua で動作します。1.6 からの移行にはインストーラーを使用し、2.0 をお使いの場合はクライアントで更新を確認してください。"
       },
       "ko": {
-        "title": "통합 방어구 시스템 1.6.5 출시",
-        "body": "HD2 통합 방어구 시스템 1.6.5\n\n이번 수정 사항\n• 방어구 라이브러리가 크면 F4 패널을 초기화할 수 없던 문제를 수정했습니다.\n• 창 모드에서 포커스가 바뀌거나 게임 창이 다시 생성된 후 F4가 작동하지 않던 문제를 수정했습니다.\n• MDL3 감지를 개선하고 다운로드 링크 옆에 설치 안내를 추가했습니다.\n\n게임을 종료하고 클라이언트에서 방어구 시스템을 다시 배포하세요.\n시스템 data 패키지를 다시 생성하고 Arsenal에서 기존 패키지를 교체한 뒤 배포하세요."
+        "title": "HD2 통합 방어구 시스템 2.0.0 출시",
+        "body": "방어구와 F4 패널이 게임 내 Lua로 동작합니다. 1.6 사용자는 설치 프로그램을, 2.0 사용자는 클라이언트 업데이트를 이용하세요."
       }
     }
   }

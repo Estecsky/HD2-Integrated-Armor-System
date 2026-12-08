@@ -2,9 +2,27 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**1.6.5**
+当前版本：**2.0.0**
 
 安装包发布在 [Releases](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases)
+
+[2.0.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Setup_x64.exe) · [2.0.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Offline_Update.zip)
+
+HD2 综合护甲系统 2.0.0
+
+【护甲与幻化】
+IAS 2.0 使用游戏自带的 Lua 5.1。护甲幻化、物理和 F4 面板可独立运行。按 F4 即可选择已部署的 Mod 外观，选「实际装备」可恢复当前穿戴的护甲。
+优化了跑步和冲刺时的武器握持，以及头发、衣物和饰品的物理碰撞计算，减少角色移动时的重复运算。
+
+【旧 Mod 转换】
+只想穿非 IAS 老 Mod 替换的那套护甲，可以继续在 Mod 管理器中直接使用。想把它的外观用到其他护甲上，再用客户端转换。带配套 IAS 骨骼包的模型也支持批量转换。
+如果转换成功，但切换到该模型后游戏明显卡顿，可能是原 Mod 的物理碰撞配置开销过高。请等待原作者优化模型，再用更新后的模型包重新转换。
+
+【安装与升级】
+安装客户端后，在「游戏与前置」按自己的配置选择「不用 MDL」或「使用 MDL」。把生成的引导包导入 Mod 管理器，启用并部署。已使用 IAS 2.0 的玩家请替换旧引导包，已有的 2.0 模型包可继续使用。
+DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按页面说明生成、部署专用启动包。
+
+## 1.6 系列历史版本
 
 [1.6.5 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V1.6.5/HD2-Integrated-Armor-System-Setup.1.6.5.exe) · [1.6.5 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V1.6.5/HD2IAS-1.6.5-offline-update.zip)
 
