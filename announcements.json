@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261208193304,
+    "sequence": 20261208211349,
     "languages": {
       "zh-CN": {
-        "title": "游戏骨架已适配，请重新转换所有 IAS 幻化 Mod",
-        "body": "箭头更新了游戏角色骨架。请先在 IAS 客户端「检查与更新」安装新版，再重新生成你正在使用的 IAS 引导包。用原始模型包重新转换所有用于 IAS 幻化的 Mod；有配套 IAS 骨骼包的，请一并选入。在 Mod 管理器中用新包替换旧引导包和模型包，启用、部署，再重启游戏。只当普通替换使用的 Mod 可照常使用。"
+        "title": "IAS 2.0.1 已发布",
+        "body": "转换器改进了旧 IAS 骨骼包、互斥配色、旧版 Basic+ 材质和军械库预览的兼容性。更新后请重新生成、替换并部署引导包，再重启游戏。面板默认 F4，可在顶部更改快捷键。"
       },
       "en": {
-        "title": "Game skeleton update: reconvert your IAS appearance mods",
-        "body": "Arrowhead updated the character skeleton. Update IAS through Check for updates, then regenerate the IAS bootstrap you use. Reconvert every mod used for IAS appearances from its original model package, including its matching IAS rig package when supplied. Replace the old bootstrap and model packages in your mod manager, enable and deploy them, then restart the game. Ordinary replacement mods used outside IAS can continue as usual."
+        "title": "IAS 2.0.1 released",
+        "body": "The converter now handles more legacy IAS rigs, color variants, Basic+ materials and armory previews. Regenerate and redeploy the bootstrap, then restart the game. The panel shortcut defaults to F4 and can be changed in the panel."
       },
       "ja": {
-        "title": "ゲームの骨格更新に対応。IAS 外見 Mod を再変換してください",
-        "body": "クライアントで IAS を更新し、使用中の IAS 起動パックを再生成してください。IAS の外見変更に使うすべての Mod を元のモデルパックから再変換し、対応する IAS 骨格パックがあれば一緒に選択してください。Mod 管理ツールで古い起動パックとモデルを置き換え、有効化・適用してからゲームを再起動してください。通常の置き換えだけに使用する Mod はそのまま使えます。"
+        "title": "IAS 2.0.1 公開",
+        "body": "旧 IAS 骨格・配色差分・旧 Basic+ 素材・武器庫プレビューの変換互換性を改善しました。起動パックを再生成し、置き換えて適用してからゲームを再起動してください。パネルの初期キー F4 は変更できます。"
       },
       "ko": {
-        "title": "게임 캐릭터 골격 변경 대응 · IAS 외형 모드를 다시 변환해 주세요",
-        "body": "클라이언트에서 IAS를 업데이트하고 사용 중인 IAS 부트스트랩을 다시 생성하세요. IAS 외형 변경에 사용하는 모든 모드를 원본 모델 패키지로 다시 변환하세요. 전용 IAS 골격 패키지가 있으면 함께 선택하세요. 모드 관리자에서 이전 부트스트랩과 모델 패키지를 교체하고 활성화 및 배포한 뒤 게임을 다시 시작하세요. 일반 교체 용도로만 쓰는 모드는 그대로 사용하면 됩니다."
+        "title": "IAS 2.0.1 출시",
+        "body": "구형 IAS 골격, 색상 옵션, 기존 Basic+ 재질과 무기고 미리보기 변환 호환성을 개선했습니다. 부트스트랩을 다시 생성하고 교체·배포한 뒤 게임을 재시작하세요. 패널의 기본 단축키 F4는 변경할 수 있습니다."
       }
     }
   }
