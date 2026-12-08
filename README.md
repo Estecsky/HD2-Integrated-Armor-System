@@ -6,7 +6,7 @@ HD2 综合护甲系统的版本更新仓库。
 
 安装包发布在 [Releases](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases)
 
-[2.0.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Setup_x64.exe) · [2.0.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Offline_Update.zip)
+[2.0.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Setup_x64.exe)
 
 HD2 综合护甲系统 2.0.0
 
