@@ -3,3 +3,5 @@ updates/1.6.4/HD2IAS-1.6.4-update.zip filter=lfs diff=lfs merge=lfs -text
 updates/1.6.5/HD2IAS-1.6.5-update.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.0.0/HD2-IAS_2.0.0_Update_Full.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.0.0/HD2-IAS_2.0.0_Update_Delta.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.0.0/20261208193304/delta.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.0.0/20261208193304/full.zip filter=lfs diff=lfs merge=lfs -text
