@@ -4,6 +4,8 @@ HD2 综合护甲系统的版本更新仓库。
 
 当前版本：**2.0.0**
 
+**更新通知 · 游戏骨架适配**　请在客户端「检查与更新」安装本次更新，重新生成引导包，并用原始素材重新转换所有用于 IAS 幻化的 Mod。在管理器中替换旧包、启用并部署，再重启游戏。
+
 安装包发布在 [Releases](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases)
 
 [2.0.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.0/HD2-IAS_2.0.0_Setup_x64.exe)
