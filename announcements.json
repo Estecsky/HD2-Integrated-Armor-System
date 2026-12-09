@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261208233850,
+    "sequence": 20261209110742,
     "languages": {
       "zh-CN": {
-        "title": "2.0.2 信标握持补丁",
-        "body": "修复第三人称举起、握住和投出战略配备信标时的右手错位。更新后，请重新生成与当前用法对应的 IAS 引导包，在 Mod 管理器替换、启用并部署，随后重启游戏。现有模型可直接继续使用。"
+        "title": "IAS 2.0.3 已发布",
+        "body": "更新步态、握持、新骨架和 F4 材质兼容。请重新生成 IAS 引导包并替换部署。遇到相关骨架或材质问题的模型请用原包重新转换。"
       },
       "en": {
-        "title": "2.0.2 stratagem beacon fix",
-        "body": "Fixed the third-person hand position while holding or throwing a stratagem beacon. Re-export your IAS prerequisite, replace and deploy it in your mod manager, then restart the game. Existing models can be reused."
+        "title": "IAS 2.0.3 released",
+        "body": "Updated gait, item grips, skeleton compatibility and F4 materials. Generate and redeploy your IAS prerequisite. Reconvert affected models from their original files."
       },
       "ja": {
-        "title": "2.0.2 戦略支援ビーコンの修正",
-        "body": "三人称で戦略支援ビーコンを持つ手の位置を修正しました。IAS 前提パックを再出力し、Mod マネージャーで置き換えて適用した後、ゲームを再起動してください。既存モデルは引き続き使用できます。"
+        "title": "IAS 2.0.3 公開",
+        "body": "歩行・把持動作、新しい骨格、F4 のマテリアル互換性を更新しました。IAS 前提パックを再生成して再適用してください。該当するモデルは元のファイルから再変換してください。"
       },
       "ko": {
-        "title": "2.0.2 스트라타젬 비콘 자세 수정",
-        "body": "3인칭에서 비콘을 들거나 던질 때 오른손의 위치를 수정했습니다. IAS 선행 팩을 다시 내보내고 모드 관리자에서 교체 및 배포한 뒤 게임을 다시 시작하세요. 기존 모델은 그대로 사용할 수 있습니다."
+        "title": "IAS 2.0.3 출시",
+        "body": "보행과 파지 동작, 새 골격 및 F4 재질 호환성을 개선했습니다. IAS 선행 팩을 다시 생성해 배포하세요. 영향을 받는 모델은 원본에서 다시 변환하세요."
       }
     }
   }
