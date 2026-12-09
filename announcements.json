@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261209110742,
+    "sequence": 20261209214347,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.3 已发布",
-        "body": "更新步态、握持、新骨架和 F4 材质兼容。请重新生成 IAS 引导包并替换部署。遇到相关骨架或材质问题的模型请用原包重新转换。"
+        "title": "IAS 2.0.4 已发布",
+        "body": "修复落地后 F4 幻化退回原甲，适配了用了晃动权重非IAS老mod的转换。请重新生成引导包并替换部署。"
       },
       "en": {
-        "title": "IAS 2.0.3 released",
-        "body": "Updated gait, item grips, skeleton compatibility and F4 materials. Generate and redeploy your IAS prerequisite. Reconvert affected models from their original files."
+        "title": "IAS 2.0.4 released",
+        "body": "Fixed F4 appearances reverting after deployment and added support for weighted accessory motion in converted non-IAS legacy armor. Regenerate and deploy the prerequisite."
       },
       "ja": {
-        "title": "IAS 2.0.3 公開",
-        "body": "歩行・把持動作、新しい骨格、F4 のマテリアル互換性を更新しました。IAS 前提パックを再生成して再適用してください。該当するモデルは元のファイルから再変換してください。"
+        "title": "IAS 2.0.4 公開",
+        "body": "着地時に F4 の外見が元に戻る問題を修正し、旧式の非 IAS 装備の揺れ用ウェイトに対応しました。前提パックを再生成して適用してください。"
       },
       "ko": {
-        "title": "IAS 2.0.3 출시",
-        "body": "보행과 파지 동작, 새 골격 및 F4 재질 호환성을 개선했습니다. IAS 선행 팩을 다시 생성해 배포하세요. 영향을 받는 모델은 원본에서 다시 변환하세요."
+        "title": "IAS 2.0.4 출시",
+        "body": "착륙 후 F4 외형이 초기화되는 현상을 수정했습니다. 구형 비 IAS 방어구 변환 시 흔들림용 가중치를 지원합니다. 선행 팩을 다시 생성해 배포하세요."
       }
     }
   }

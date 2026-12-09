@@ -2,7 +2,20 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.3**
+当前版本：**2.0.4**
+
+[2.0.4 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.4/HD2-IAS_2.0.4_Setup_x64.exe) · [2.0.4 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.4/HD2-IAS_2.0.4_Offline_Update.zip)
+
+1. 修复从舰桥进入任务后，F4 幻化偶尔退回实际装备并提示 AVATAR 的问题。
+2. 适配了用了晃动权重非IAS老mod的转换。
+3. 2.0.4 成为 2.0 系列在线更新的中转版本。旧版先更新到 2.0.4，重启客户端后即可检查后续更新。
+
+更新后请重新生成 IAS 引导包，在 Mod 管理器里替换并部署。需要补回挂件晃动的非 IAS 老 Mod，请用原包重新转换。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.3 历史版本
 
 [2.0.3 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.3/HD2-IAS_2.0.3_Setup_x64.exe) · [2.0.3 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.3/HD2-IAS_2.0.3_Offline_Update.zip)
 
@@ -118,5 +131,7 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
