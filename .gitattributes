@@ -17,3 +17,5 @@ updates/2.0.3/20261209110742/full.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.0.3/20261209110742/delta.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.0.4/20261209214347/full.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.0.4/20261209214347/delta.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.0.5/20261210131352/full.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.0.5/20261210131352/delta.zip filter=lfs diff=lfs merge=lfs -text
