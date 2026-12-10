@@ -2,7 +2,20 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.5**
+当前版本：**2.0.6**
+
+[2.0.6 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.6/HD2-IAS_2.0.6_Setup_x64.exe) · [2.0.6 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.6/HD2-IAS_2.0.6_Offline_Update.zip)
+
+《绝地潜兵 2》更新了装备登记文件。IAS 2.0.5 遇到新文件时误用了旧版装备参考，导致部分旧护甲和带骨骼包的 IAS Mod 转换失败。2.0.6 改为直接核对游戏里实际使用的护甲资源。
+
+遇到资源不符、材质读取失败或骨骼包有问题时，转换器会显示具体原因，停止该项并清理临时文件。军械库预览也会直接报告网格或资源错误。
+
+之前转换失败的 Mod，请更新客户端后用原包重新转换。已转换成功的 Mod 可以继续使用。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.5 历史版本
 
 [2.0.5 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.5/HD2-IAS_2.0.5_Setup_x64.exe) · [2.0.5 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.5/HD2-IAS_2.0.5_Offline_Update.zip)
 
@@ -143,6 +156,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 

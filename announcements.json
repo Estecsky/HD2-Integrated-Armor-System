@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261210131352,
+    "sequence": 20261210221732,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.5 已发布",
-        "body": "修复「切变」和其他枪械在跑步时的握持错位。请重新生成引导包并替换部署。"
+        "title": "IAS 2.0.6 已发布",
+        "body": "《绝地潜兵 2》更新了装备登记文件，IAS 2.0.5 误用了旧参考，导致部分 Mod 转换失败。2.0.6 修复了参考选择。请用原包重试失败的转换。"
       },
       "en": {
-        "title": "IAS 2.0.5 released",
-        "body": "Fixed grip alignment while running with the Shear and other firearms. Regenerate and deploy the prerequisite pack."
+        "title": "IAS 2.0.6 released",
+        "body": "Helldivers 2 changed its armor registry file. IAS 2.0.5 selected an outdated reference and rejected some conversions. Update IAS and retry failed conversions from the original files."
       },
       "ja": {
-        "title": "IAS 2.0.5 公開",
-        "body": "シアーなどの銃器を持って走る際の手のずれを修正しました。前提パックを再生成して適用してください。"
+        "title": "IAS 2.0.6 公開",
+        "body": "ゲームの装備登録ファイル更新後、IAS 2.0.5 が旧データを参照して変換に失敗する問題を修正しました。元のファイルから再変換してください。"
       },
       "ko": {
-        "title": "IAS 2.0.5 출시",
-        "body": "전단기 등 총기를 들고 달릴 때 손 위치가 어긋나는 문제를 수정했습니다. 선행 팩을 다시 생성해 배포하세요."
+        "title": "IAS 2.0.6 출시",
+        "body": "게임 장비 등록 파일이 바뀐 뒤 IAS 2.0.5가 이전 데이터를 사용해 일부 변환에 실패하던 문제를 수정했습니다. 원본 파일로 다시 변환하세요."
       }
     }
   }
