@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261209214347,
+    "sequence": 20261210131352,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.4 已发布",
-        "body": "修复落地后 F4 幻化退回原甲，适配了用了晃动权重非IAS老mod的转换。请重新生成引导包并替换部署。"
+        "title": "IAS 2.0.5 已发布",
+        "body": "修复「切变」和其他枪械在跑步时的握持错位。请重新生成引导包并替换部署。"
       },
       "en": {
-        "title": "IAS 2.0.4 released",
-        "body": "Fixed F4 appearances reverting after deployment and added support for weighted accessory motion in converted non-IAS legacy armor. Regenerate and deploy the prerequisite."
+        "title": "IAS 2.0.5 released",
+        "body": "Fixed grip alignment while running with the Shear and other firearms. Regenerate and deploy the prerequisite pack."
       },
       "ja": {
-        "title": "IAS 2.0.4 公開",
-        "body": "着地時に F4 の外見が元に戻る問題を修正し、旧式の非 IAS 装備の揺れ用ウェイトに対応しました。前提パックを再生成して適用してください。"
+        "title": "IAS 2.0.5 公開",
+        "body": "シアーなどの銃器を持って走る際の手のずれを修正しました。前提パックを再生成して適用してください。"
       },
       "ko": {
-        "title": "IAS 2.0.4 출시",
-        "body": "착륙 후 F4 외형이 초기화되는 현상을 수정했습니다. 구형 비 IAS 방어구 변환 시 흔들림용 가중치를 지원합니다. 선행 팩을 다시 생성해 배포하세요."
+        "title": "IAS 2.0.5 출시",
+        "body": "전단기 등 총기를 들고 달릴 때 손 위치가 어긋나는 문제를 수정했습니다. 선행 팩을 다시 생성해 배포하세요."
       }
     }
   }

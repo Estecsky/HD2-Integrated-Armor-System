@@ -2,7 +2,19 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.4**
+当前版本：**2.0.5**
+
+[2.0.5 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.5/HD2-IAS_2.0.5_Setup_x64.exe) · [2.0.5 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.5/HD2-IAS_2.0.5_Offline_Update.zip)
+
+1. 修复 LAS-22「切变」及其他枪械在跑步、冲刺时可能出现的右手脱离握把或手腕歪斜。
+2. 补齐现版游戏中五种枪械模型的识别。武器切换时重新确认当前握持的枪，减少连续跑动时的重复查询。
+
+更新后请重新生成当前使用的 IAS 引导包，在 Mod 管理器中替换并部署，再重启游戏。现有角色 Mod 可以直接使用。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.4 历史版本
 
 [2.0.4 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.4/HD2-IAS_2.0.4_Setup_x64.exe) · [2.0.4 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.4/HD2-IAS_2.0.4_Offline_Update.zip)
 
@@ -131,6 +143,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 
