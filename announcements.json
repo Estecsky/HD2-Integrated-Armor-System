@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261212150753,
+    "sequence": 20261212234038,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.7 已发布",
-        "body": "修复部分非 IAS 老 Mod 在落地后随移动距离增加而拉伸、开裂的问题。请用原包重新转换受影响的模型。F4 新增拖动、缩放和静音 MP4 背景，请重新导出引导包并在 Mod 管理器替换部署。"
+        "title": "IAS 2.0.8 已发布",
+        "body": "修复 2.0.7 误判部分旧 Mod 蒙皮数据的问题，支持多组件包按顺序重排重复编号，改善跑动时右手握持。转换失败的模型请用原包重试。握持修正需要重新导出引导包，在管理器里替换并部署。"
       },
       "en": {
-        "title": "IAS 2.0.7 released",
-        "body": "Fixed stretching and tearing in some older non-IAS armor mods as you move away from the drop point. Reconvert affected mods from their original files. Export and redeploy the loader for the movable, resizable F4 panel and silent MP4 backgrounds."
+        "title": "IAS 2.0.8 released",
+        "body": "Fixed a 2.0.7 issue that rejected valid skinning data, added ordered numbering for compatible components, and improved right-hand alignment when running. Retry failed conversions from the original files. Export and redeploy the loader for the grip fix."
       },
       "ja": {
-        "title": "IAS 2.0.7 公開",
-        "body": "一部の旧式の非 IAS Mod で降下地点から離れるほどモデルが伸びたり裂けたりする問題を修正しました。対象の Mod は元のファイルから再変換してください。F4 パネルの移動、拡大縮小、無音 MP4 背景を使うには、ローダーを再出力して差し替え、再配置してください。"
+        "title": "IAS 2.0.8 公開",
+        "body": "2.0.7 で一部の旧 Mod のスキニング情報を誤判定する問題を修正しました。併用できるパーツの重複番号を整理し、走行時の右手のずれを軽減しました。変換に失敗した場合は元のファイルで再試行してください。右手の修正にはローダーの再出力と再配置が必要です。"
       },
       "ko": {
-        "title": "IAS 2.0.7 출시",
-        "body": "일부 구형 비 IAS 모드에서 착륙 지점에서 멀어질수록 모델이 늘어나거나 찢어지던 문제를 수정했습니다. 해당 모드는 원본으로 다시 변환하세요. F4 패널 이동, 크기 조절 및 무음 MP4 배경을 사용하려면 로더를 다시 내보내고 교체한 후 배포하세요."
+        "title": "IAS 2.0.8 출시",
+        "body": "2.0.7에서 일부 구형 모드의 스키닝 정보를 잘못 판정하던 문제를 수정했습니다. 함께 쓸 수 있는 구성 요소의 중복 번호를 정리하고 달릴 때 오른손이 어긋나는 현상을 줄였습니다. 변환에 실패한 경우 원본으로 다시 시도하세요. 오른손 수정을 적용하려면 로더를 다시 내보내고 배포하세요."
       }
     }
   }
