@@ -2,7 +2,24 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.6**
+当前版本：**2.0.7**
+
+[2.0.7 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.7/HD2-IAS_2.0.7_Setup_x64.exe) · [2.0.7 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.7/HD2-IAS_2.0.7_Offline_Update.zip)
+
+部分非 IAS 旧护甲的顶点权重总和有细微偏差，角色移动越远，模型越容易拉伸或开裂。转换器现在会校正这类偏差，保留原有的骨骼绑定和晃动效果。受影响的旧护甲请用原包重新转换，在 Mod 管理器里替换旧成品。
+
+改进了普通旧护甲的附加骨跟随，减少切换外观后原甲部件露出的情况。修正了部分带校准的 IAS 角色跑动时手部与装备错位的问题。
+
+F4 面板可以拖动标题栏调整位置，右下角的减号和加号可调整大小。位置和大小会自动保存，点击「复位」可恢复默认布局。面板显示不全或没有出现时，可以试试关闭游戏里的「动态分辨率缩放」。
+
+请重新导出与你的环境匹配的引导包，在 Mod 管理器里替换旧引导包并重新部署。
+
+面板皮肤支持 MP4 静音循环背景。把视频命名为 background.mp4，放在 skin.json 旁边。皮肤制作教程和 AI 制作技能已同步更新。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.6 历史版本
 
 [2.0.6 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.6/HD2-IAS_2.0.6_Setup_x64.exe) · [2.0.6 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.6/HD2-IAS_2.0.6_Offline_Update.zip)
 
@@ -156,6 +173,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 

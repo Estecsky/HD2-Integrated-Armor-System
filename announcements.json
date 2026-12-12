@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261210221732,
+    "sequence": 20261212150753,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.6 已发布",
-        "body": "《绝地潜兵 2》更新了装备登记文件，IAS 2.0.5 误用了旧参考，导致部分 Mod 转换失败。2.0.6 修复了参考选择。请用原包重试失败的转换。"
+        "title": "IAS 2.0.7 已发布",
+        "body": "修复部分非 IAS 老 Mod 在落地后随移动距离增加而拉伸、开裂的问题。请用原包重新转换受影响的模型。F4 新增拖动、缩放和静音 MP4 背景，请重新导出引导包并在 Mod 管理器替换部署。"
       },
       "en": {
-        "title": "IAS 2.0.6 released",
-        "body": "Helldivers 2 changed its armor registry file. IAS 2.0.5 selected an outdated reference and rejected some conversions. Update IAS and retry failed conversions from the original files."
+        "title": "IAS 2.0.7 released",
+        "body": "Fixed stretching and tearing in some older non-IAS armor mods as you move away from the drop point. Reconvert affected mods from their original files. Export and redeploy the loader for the movable, resizable F4 panel and silent MP4 backgrounds."
       },
       "ja": {
-        "title": "IAS 2.0.6 公開",
-        "body": "ゲームの装備登録ファイル更新後、IAS 2.0.5 が旧データを参照して変換に失敗する問題を修正しました。元のファイルから再変換してください。"
+        "title": "IAS 2.0.7 公開",
+        "body": "一部の旧式の非 IAS Mod で降下地点から離れるほどモデルが伸びたり裂けたりする問題を修正しました。対象の Mod は元のファイルから再変換してください。F4 パネルの移動、拡大縮小、無音 MP4 背景を使うには、ローダーを再出力して差し替え、再配置してください。"
       },
       "ko": {
-        "title": "IAS 2.0.6 출시",
-        "body": "게임 장비 등록 파일이 바뀐 뒤 IAS 2.0.5가 이전 데이터를 사용해 일부 변환에 실패하던 문제를 수정했습니다. 원본 파일로 다시 변환하세요."
+        "title": "IAS 2.0.7 출시",
+        "body": "일부 구형 비 IAS 모드에서 착륙 지점에서 멀어질수록 모델이 늘어나거나 찢어지던 문제를 수정했습니다. 해당 모드는 원본으로 다시 변환하세요. F4 패널 이동, 크기 조절 및 무음 MP4 배경을 사용하려면 로더를 다시 내보내고 교체한 후 배포하세요."
       }
     }
   }
