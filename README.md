@@ -2,7 +2,22 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.8**
+当前版本：**2.0.9**
+
+[2.0.9 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.9/HD2-IAS_2.0.9_Setup_x64.exe) · [2.0.9 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.9/HD2-IAS_2.0.9_Offline_Update.zip)
+
+修复 2.0.8 转换部分旧护甲时误报“无有效骨骼权重”或“不支持的顶点字段”的问题。转换器会保留可直接使用的原始模型数据，识别旧包中重复记录的相同部件。
+
+部分模型无法生成军械库预览或读取封面时，仍可导出完整的 F4 幻化。受影响的部位在军械库显示实际装备，详情见转换日志。
+
+修复输出目录里其他 ZIP 被占用时整批转换中断的问题。同一 Mod 的不同版本可使用不同文件名批量导出。若管理器标识相同，请只安装其中一份。
+
+此前转换失败的模型请用原包重试。已正常使用的模型无需重转，也无需更换引导包。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.8 历史版本
 
 [2.0.8 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.8/HD2-IAS_2.0.8_Setup_x64.exe) · [2.0.8 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.8/HD2-IAS_2.0.8_Offline_Update.zip)
 
@@ -186,6 +201,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 
