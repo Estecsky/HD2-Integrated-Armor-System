@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261213180752,
+    "sequence": 20261215003614,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.0.9 已发布",
-        "body": "修复部分旧护甲误报顶点字段和骨骼权重错误的问题，改进军械库预览、封面和批量转换兼容性。此前失败的模型请用原包重试。已正常使用的模型无需重转，也无需更换引导包。"
+        "title": "IAS 2.1.0 已发布",
+        "body": "新增可单独生成的第一人称 Mod，默认 F9 切换。修复普通旧甲开镜手位，改进布条碰撞。请重新生成并部署 IAS 引导包。2.0.5 至 2.0.9 可直接更新，更早版本请下载新安装包或先升级至 2.0.5。"
       },
       "en": {
-        "title": "IAS 2.0.9 released",
-        "body": "Fixed incorrect vertex and bone weight errors on some older armor mods. Improved armory preview, cover image and batch conversion handling. Retry failed conversions with the original files. Working models and loaders need no changes."
+        "title": "IAS 2.1.0 released",
+        "body": "Export the optional first-person Mod separately and press F9 to switch views. Updated hand tracking for older armor and cloth collisions. Regenerate and deploy your IAS bootstrap. Versions 2.0.5 through 2.0.9 can update directly. For earlier versions, use the new installer or upgrade to 2.0.5 first."
       },
       "ja": {
-        "title": "IAS 2.0.9 公開",
-        "body": "一部の旧防具 Mod で頂点属性やボーンウェイトのエラーが誤って表示される問題を修正しました。プレビュー、カバー画像、一括変換の処理も改善しました。失敗した場合は元のファイルで再試行してください。使用中のモデルの再変換やローダーの交換は不要です。"
+        "title": "IAS 2.1.0 公開",
+        "body": "一人称 Mod を個別に出力できます。F9 で視点を切り替えます。旧防具の照準時の手のずれを修正し、布の衝突処理を改善しました。IAS 起動パックを再生成して配置してください。2.0.5～2.0.9 は直接更新できます。それ以前は新しいインストーラーを使うか、先に 2.0.5 へ更新してください。"
       },
       "ko": {
-        "title": "IAS 2.0.9 출시",
-        "body": "일부 구형 방어구 모드의 정점 속성과 뼈 가중치 오류를 잘못 표시하던 문제를 수정했습니다. 미리 보기, 표지 이미지, 일괄 변환 처리도 개선했습니다. 실패한 모드는 원본 파일로 다시 시도하세요. 정상적으로 쓰던 모델과 로더는 그대로 사용하세요."
+        "title": "IAS 2.1.0 출시",
+        "body": "1인칭 모드를 별도로 생성하고 F9로 시점을 전환할 수 있습니다. 구형 방어구의 조준 시 손 위치와 천 충돌 처리를 개선했습니다. IAS 시작 팩을 다시 생성하고 배포하세요. 2.0.5~2.0.9는 바로 업데이트할 수 있습니다. 이전 버전은 새 설치 파일을 사용하거나 먼저 2.0.5로 업데이트하세요."
       }
     }
   }

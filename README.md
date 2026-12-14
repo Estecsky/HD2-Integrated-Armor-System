@@ -2,7 +2,24 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.0.9**
+当前版本：**2.1.0**
+
+[2.1.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.0/HD2-IAS_2.1.0_Setup_x64.exe) · [2.1.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.0/HD2-IAS_2.1.0_Offline_Update.zip)
+
+新增可选的手动第一人称。在首页点击「生成第一人称组件」，把生成的 ZIP 和新版 IAS 引导包一起导入管理器，启用并部署。默认按 F9 切换视角，可在 F4 面板的「快捷键」页改键。不装组件也能正常使用幻化。请勿同时启用其他第一人称 Mod。
+
+大部分 IAS 二次元角色在制作时会把脖子保留在身体模型上。我们专门为这类模型微调了第一人称镜头的位置和低头角度。使用绝大部分模型时，低头就能直接看到欧派，脖子也不会挡住视野。
+
+修复普通旧 Mod 幻化后，原生开镜时手腕与手指跟随不同动作导致的双手错位。改进相连布条的物理碰撞。
+
+更新后请重新生成并替换 IAS 引导包，部署后重启游戏。已转换的旧 Mod 无需重新转换。
+
+2.1.0 是新的更新中转版本。2.0.5 至 2.0.9 可直接更新。2.0.4 及更早版本请下载 2.1.0 安装包，也可先升级至 2.0.5 再更新。下一个中转版本将不再直接支持 2.0.5 及更早版本。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.0.9 历史版本
 
 [2.0.9 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.9/HD2-IAS_2.0.9_Setup_x64.exe) · [2.0.9 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.0.9/HD2-IAS_2.0.9_Offline_Update.zip)
 
@@ -201,6 +218,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 
