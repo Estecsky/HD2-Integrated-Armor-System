@@ -1,6 +1,7 @@
 《HD2 综合护甲系统（IAS）使用、分发与署名许可》
 第 1.0 版 · 2026 年 12 月 15 日
-IAS开发组
+开发团队　IAS开发组
+项目作者　AQ_Echoo、WisA9、MUuuELSYSE
 https://github.com/Estecsky/HD2-Integrated-Armor-System
 
 [中文正式条款]
@@ -50,9 +51,10 @@ IAS 各部分的著作权由相应权利人享有。除本许可明确授予的�
 
 转发 IAS 原包、发布使用 IAS 转换或依赖 IAS 运行的 Mod、皮肤和预设，或以
 IAS 为主题制作教程、演示时，请在发布页、简介或随附说明中清楚标明项目名称、
-团队署名和仓库链接。可直接使用下面这行文字。
+团队署名和仓库链接。你也可以像下例一样列出三位 IAS 项目作者。
 
-  所用工具为 IAS开发组开发的 HD2 综合护甲系统（IAS）。
+  HD2 综合护甲系统（IAS） · IAS开发组
+  项目作者　AQ_Echoo、WisA9、MUuuELSYSE
   https://github.com/Estecsky/HD2-Integrated-Armor-System
 
 个人游玩、私下测试，以及仅在普通游戏截图、录像或直播中出现 IAS 界面的情形，
@@ -111,6 +113,7 @@ HD2 Integrated Armor System (IAS)
 License for Use, Distribution and Attribution
 Version 1.0 · 15 December 2026
 IAS Development Team
+Project authors  AQ_Echoo, WisA9, MUuuELSYSE
 https://github.com/Estecsky/HD2-Integrated-Armor-System
 
 1. Scope
@@ -176,10 +179,10 @@ Clearly identify the project and its team and link to the repository on the
 release page, in the description or in the accompanying notes. This applies to
 original IAS packages you redistribute, mods, skins or presets you publish
 that were converted with IAS or require it to run, and tutorials or demos
-about IAS. You may use the following credit.
+about IAS. You may also name the three IAS authors as shown below.
 
-  This work uses HD2 Integrated Armor System (IAS),
-  developed by the IAS Development Team.
+  HD2 Integrated Armor System (IAS) · IAS Development Team
+  Project authors  AQ_Echoo, WisA9, MUuuELSYSE
   https://github.com/Estecsky/HD2-Integrated-Armor-System
 
 No credit is required for personal gameplay, private testing or incidental
