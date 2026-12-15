@@ -1,0 +1,246 @@
+《HD2 综合护甲系统（IAS）使用、分发与署名许可》
+第 1.0 版 · 2026 年 12 月 15 日
+IAS开发组
+https://github.com/Estecsky/HD2-Integrated-Armor-System
+
+[中文正式条款]
+本许可的中文条款具有正式效力，英文译文仅供参考。
+如中英文表述有歧义或不一致，以中文条款为准。
+
+一、适用范围
+
+本许可适用于项目仓库及其 Releases 中明确采用本许可的版本，涵盖 IAS 客户端、
+转换器、F4 面板、引导包、第一人称组件、更新包、脚本和文档中由项目权利人享有著
+作权或有权许可的部分。下文将这些部分统称为“IAS”。
+
+IAS 各部分的著作权由相应权利人享有。除本许可明确授予的权利外，
+权利人保留其他权利。第三方软件、游戏资源、模型、贴图、音乐及其他素材
+按各自的许可或授权条件使用。
+
+二、玩家和创作者可以做什么
+
+在遵守本许可的前提下，权利人授予你一项全球范围内、免费、非独占、不可转让且不可
+再许可的使用许可。许可期限持续至相应著作权保护期届满，依第七条提前终止的除外。
+
+  1. 你可以为个人游玩、学习、研究和本许可允许的创作活动下载、安装、
+     运行和备份 IAS，也可以在本地修改和测试 IAS，供自己使用。
+  2. 你可以使用 IAS 制作、转换和测试你有权处理的 Mod，制作面板皮肤和预设，
+     并按第三条和第五条的约定交付或发布作品。
+  3. 你可以制作并公开分享安装教程、演示视频、直播和评测，
+     在其中展示 IAS 界面和使用效果。
+  4. 你可以分享项目链接，也可以免费转发完整、未经修改的官方安装包或离线更新
+     包。转发文件时，请随附本许可全文，保留原有版权、署名及第三方许可文件，
+     并标明版本和项目来源。
+
+三、Mod 成品与系统组件
+
+你保留对原创模型、贴图、皮肤、预设等内容的权利。使用他人的 Mod 或素材时，
+请确认原授权允许相应的修改和分发，并遵守原作者的署名及其他条件。
+收费交付或发布时，还须确认原授权允许相应的商业使用。
+
+你可以免费或付费分发 IAS 正常导出的 Mod 成品。转换器自动写入成品、供该 Mod
+运行所需的 IAS 文件可以随成品一同交付。请保留成品中已有的系统和原作者署名。
+接收者可依本许可使用其中的 IAS 部分。
+
+单独生成的 IAS 引导包和第一人称组件供玩家自行部署。发布 Mod 时，请提供项
+目链接和安装说明，让玩家按自己的使用环境生成这些组件。未经事先书面许可，
+请勿将这些组件单独上传、随 Mod 打包，或提取成品里的 IAS 文件供其他项目使用。
+
+四、公开发布时如何署名
+
+转发 IAS 原包、发布使用 IAS 转换或依赖 IAS 运行的 Mod、皮肤和预设，或以
+IAS 为主题制作教程、演示时，请在发布页、简介或随附说明中清楚标明项目名称、
+团队署名和仓库链接。可直接使用下面这行文字。
+
+  所用工具为 IAS开发组开发的 HD2 综合护甲系统（IAS）。
+  https://github.com/Estecsky/HD2-Integrated-Armor-System
+
+个人游玩、私下测试，以及仅在普通游戏截图、录像或直播中出现 IAS 界面的情形，
+均免于署名。请将项目署名与 Mod 作者署名分开，不得冒充项目官方或
+暗示开发组为你的作品背书。
+
+五、原创委托、付费下载与收费限制
+
+  1. 允许收费制作原创 Mod。你可以接受原创 Mod 制作委托，自行定价，
+     并使用 IAS 转换、测试和交付作品。为完成该原创委托而转换自己制作的作品，
+     属于委托制作的一部分。
+
+  2. 允许将 IAS 转换成品放入付费下载区。你可以将有权收费分发
+     的 Mod 成品设为付费下载、会员专享、赞助专享或付费抢先体验，
+     也可以自行决定是否提供免费版本。
+
+  3. 禁止收费代转换。不得向他人收取费用，代其将已有的 Mod 转换为 IAS 格式。
+     将代转换费改称为成品下载费、服务费或其他费用的，仍属于收费代转换。
+
+  4. 禁止倒卖 IAS。不得出售、出租或转售 IAS 软件本体或其任何组成部分。
+     依第三条随 Mod 成品一同交付必要的 IAS 文件，不属于倒卖 IAS。
+
+你可以接受自愿打赏，也可以通过教程、视频和直播获得平台广告分成或创作激励。
+
+六、修改版与其他授权
+
+未经相关权利人事先明确书面许可，不得向他人提供 IAS 修改版、换名版或重新封装的
+安装包，也不得将 IAS 的代码或组件复制到其他软件中发布。第三条允许随 Mod 成品交
+付的文件除外。不得删除、遮挡或篡改已有的版权、作者和许可声明。
+
+本许可不限制你依法享有的权利，也不限制 GitHub 服务条款允许
+的站内查看和 Fork 等操作。
+
+需要额外授权时，可通过项目仓库的 Issues 联系开发组，说明拟使用的组件、
+发布方式和收费安排。取得书面授权后，方可按约定使用。
+  https://github.com/Estecsky/HD2-Integrated-Armor-System/issues
+
+七、许可终止与责任
+
+违反本许可时，你依据本许可取得的授权自动终止。请停止未经授权的使用和分发，并移
+除你控制范围内的违规下载及发布内容。其他用户已依本许可合法取得的授权不受影响。
+
+IAS 按现状提供。游戏或其他 Mod 更新后，部分功能可能失效。请在使用前备份原始
+文件和配置。在适用法律允许的范围内，权利人不保证 IAS 持续可用或兼容特定环境，
+对因使用或无法使用 IAS 造成的文件损坏、数据丢失及其他损失不承担责任。
+依法不得免除或限制的责任除外。
+
+==============================================================================
+
+[English Translation for Reference Only]
+The Chinese text is the legally binding version of this license. The English
+translation is for reference only. In the event of any ambiguity or discrepancy
+between the two versions, the Chinese text prevails.
+
+HD2 Integrated Armor System (IAS)
+License for Use, Distribution and Attribution
+Version 1.0 · 15 December 2026
+IAS Development Team
+https://github.com/Estecsky/HD2-Integrated-Armor-System
+
+1. Scope
+
+This license applies to versions in the project repository and its Releases
+that expressly adopt it. It covers the parts of the IAS client, converter, F4
+panel, bootstrap package, first-person component, update packages, scripts and
+documentation for which the project’s rights holders own the copyright or have
+authority to grant a license. This license refers to those parts collectively
+as “IAS”.
+
+The respective rights holders retain copyright in each part of IAS and reserve
+all rights not expressly granted here. Third-party software, game assets,
+models, textures, music and other materials remain subject to their own
+licenses or terms of use.
+
+2. Permissions for players and creators
+
+Subject to these terms, the rights holders grant you a worldwide,
+royalty-free, non-exclusive license that you may neither transfer nor
+sublicense. It lasts until the relevant copyright expires, unless it ends
+earlier under Section 7.
+
+  a) You may download, install, run and back up IAS for personal gameplay,
+     study, research and creative work permitted by this license. You may also
+     modify and test IAS locally for your own use.
+  b) You may use IAS to create, convert and test mods you have permission to
+     work with, create panel skins and presets, and deliver or publish your
+     work under Sections 3 and 5.
+  c) You may create and publicly share installation guides, demo videos,
+     livestreams and reviews that show the IAS interface and how it works.
+  d) You may share project links and redistribute complete, unmodified
+     official installers or offline update packages free of charge. Include
+     this license in full, preserve all original copyright notices, credits
+     and third-party license files, and identify the version and project
+     source.
+
+3. Finished mods and IAS components
+
+You keep your rights to your original models, textures, skins, presets and
+other work. When using someone else’s mod or assets, check that the original
+terms permit the modifications and distribution you intend. Follow the
+creator’s attribution requirements and other conditions. If you charge for
+delivery or distribution, also check that those terms allow the intended
+commercial use.
+
+You may distribute mods exported through the normal IAS workflow for free or
+for a fee. You may include the IAS files that the converter automatically adds
+to the mod and that the mod needs to run. Keep the existing credits for IAS
+and the original creators. Recipients may use the included IAS files under
+this license.
+
+Players deploy the separately generated IAS bootstrap package and first-person
+component themselves. When publishing a mod, provide the project link and
+installation instructions so players can generate these components for their
+own setup. Without prior written permission, do not upload these components
+separately, bundle them with a mod or extract IAS files from a finished mod
+for use in other projects.
+
+4. Attribution when publishing
+
+Clearly identify the project and its team and link to the repository on the
+release page, in the description or in the accompanying notes. This applies to
+original IAS packages you redistribute, mods, skins or presets you publish
+that were converted with IAS or require it to run, and tutorials or demos
+about IAS. You may use the following credit.
+
+  This work uses HD2 Integrated Armor System (IAS),
+  developed by the IAS Development Team.
+  https://github.com/Estecsky/HD2-Integrated-Armor-System
+
+No credit is required for personal gameplay, private testing or incidental
+appearances of the IAS interface in ordinary gameplay screenshots, recordings
+or livestreams. Keep project credits separate from mod author credits. Do not
+impersonate the project team or imply that it endorses your work.
+
+5. Commissions, paid downloads and fees
+
+  a) You may charge for creating original mods. You may accept commissions for
+     original mods, set your own prices and use IAS to convert, test and
+     deliver your work. Converting your own creation to fulfill that
+     commission is part of the commissioned work.
+
+  b) You may offer IAS-converted mods as paid downloads. If you have the right
+     to distribute a mod for a fee, you may sell downloads, restrict access to
+     members or supporters, or offer paid early access. You decide whether to
+     offer a free version.
+
+  c) Paid conversion services are prohibited. You may not charge a customer to
+     convert an existing mod to IAS format on their behalf. Calling the
+     conversion fee a download fee, a service fee or anything else does not
+     change this rule.
+
+  d) You may not resell IAS. You may not sell, rent out or resell IAS itself
+     or any of its components. Including the necessary IAS files with a
+     finished mod as permitted by Section 3 does not constitute resale of IAS.
+
+You may accept voluntary tips and earn a share of platform advertising revenue
+or creator rewards from tutorials, videos and livestreams.
+
+6. Modified versions and other permissions
+
+Without prior express written permission from the relevant rights holders, you
+may not provide modified or rebranded versions of IAS or repackaged installers
+to others, or copy IAS code or components into other software for
+distribution. This restriction excludes the files you may distribute with
+finished mods under Section 3. Do not remove, obscure or alter existing
+copyright notices, author credits or license notices.
+
+This license does not limit your rights under applicable law or restrict
+actions permitted by GitHub’s Terms of Service, such as viewing and forking
+the repository on GitHub.
+
+For additional permissions, contact the development team through the project’s
+Issues. Describe the components you intend to use, how you plan to distribute
+them and any fees you intend to charge. Obtain written permission before
+proceeding, and follow the agreed terms.
+  https://github.com/Estecsky/HD2-Integrated-Armor-System/issues
+
+7. Termination and liability
+
+If you violate this license, the rights it grants you end automatically. Stop
+any unauthorized use and distribution, and remove any noncompliant downloads
+and publications under your control. Other users keep the rights they have
+lawfully obtained under this license.
+
+IAS is provided “as is”. Updates to the game or other mods may cause some
+features to stop working. Back up your original files and settings before use.
+To the extent permitted by applicable law, the rights holders do not warrant
+continued availability or compatibility with any particular setup and accept
+no liability for file damage, data loss or other losses arising from the use
+of, or inability to use, IAS. Nothing in this license excludes or limits
+liability where the law prohibits doing so.
