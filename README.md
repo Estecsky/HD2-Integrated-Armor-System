@@ -2,7 +2,34 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.1.0**
+当前版本：**2.1.1**
+
+[2.1.1 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.1/HD2-IAS_2.1.1_Setup_x64.exe) · [2.1.1 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.1/HD2-IAS_2.1.1_Offline_Update.zip)
+
+老 Mod 免转换幻化
+直接替换护甲模型的老 Mod 现在可以用原包幻化。在客户端「可选组件」页点击「生成注入幻化包」。将组件、老 Mod 原包和新版 IAS 引导包一起启用，部署后重启游戏。
+
+按 F4 打开身体或头盔的外观列表。识别到的老 Mod 和 IAS 外观列在一起，老 Mod 带有「Mod ·」标记。幻化仅对自己的角色生效。若游戏尚未载入所需部件，面板会提示并恢复原选择。
+
+形态键
+F4 新增「形态键」。选择支持形态键的角色后，可以调整表情等细节。可调项和范围由当前模型决定，设置按角色保存。支持自动眨眼的角色还可调整眨眼间隔和时长。
+
+面板镜头固定
+打开 F4 面板后，镜头会自动固定，方便观察角色外观、微调表情。此时部分游戏 UI 可能会暂时偏移或跳动，属于正常现象。关闭面板后即可恢复视角控制。
+
+物理解算
+引导包更新至 RC3.7.22，优化了动态碰撞和布条摆动。已有模型无需重新转换。
+
+安装与更新
+第一人称组件也移到了「可选组件」页，仍可独立安装。
+更新后请打开客户端，根据是否使用 MDL 生成对应的 RC3.7.22 引导包，在管理器中替换旧引导包并重新部署。
+
+2.1.0 可直接更新至 2.1.1。2.0.5 至 2.0.9 请先升至 2.1.0，或直接下载新版安装包。2.0.4 及更早版本请下载新版安装包。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.1.0 历史版本
 
 [2.1.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.0/HD2-IAS_2.1.0_Setup_x64.exe) · [2.1.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.1.0/HD2-IAS_2.1.0_Offline_Update.zip)
 
@@ -15,9 +42,6 @@ HD2 综合护甲系统的版本更新仓库。
 更新后请重新生成并替换 IAS 引导包，部署后重启游戏。已转换的旧 Mod 无需重新转换。
 
 2.1.0 是新的更新中转版本。2.0.5 至 2.0.9 可直接更新。2.0.4 及更早版本请下载 2.1.0 安装包，也可先升级至 2.0.5 再更新。下一个中转版本将不再直接支持 2.0.5 及更早版本。
-
-<details>
-<summary>历史版本与下载</summary>
 
 ## 2.0.9 历史版本
 

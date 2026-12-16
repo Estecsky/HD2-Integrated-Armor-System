@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261215003614,
+    "sequence": 20261216233607,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.1.0 已发布",
-        "body": "新增可单独生成的第一人称 Mod，默认 F9 切换。修复普通旧甲开镜手位，改进布条碰撞。请重新生成并部署 IAS 引导包。2.0.5 至 2.0.9 可直接更新，更早版本请下载新安装包或先升级至 2.0.5。"
+        "title": "IAS 2.1.1 已发布",
+        "body": "F4 新增形态键调节，打开面板时镜头固定，部分游戏 UI 可能暂时偏移。可在「可选组件」生成老 Mod 免转换幻化组件。请重新生成并部署引导包。2.1.0 可直接更新，2.0.5 至 2.0.9 可先升到 2.1.0，更早版本请下载新安装包。"
       },
       "en": {
-        "title": "IAS 2.1.0 released",
-        "body": "Export the optional first-person Mod separately and press F9 to switch views. Updated hand tracking for older armor and cloth collisions. Regenerate and deploy your IAS bootstrap. Versions 2.0.5 through 2.0.9 can update directly. For earlier versions, use the new installer or upgrade to 2.0.5 first."
+        "title": "IAS 2.1.1 released",
+        "body": "Adjust shape keys in F4. The camera stays still while the panel is open and some HUD elements may shift temporarily. Export the optional component for compatible legacy mods without conversion. Regenerate and deploy the bootstrap. Update directly from 2.1.0. From 2.0.5–2.0.9, update to 2.1.0 first or use the installer. Earlier versions require the installer."
       },
       "ja": {
-        "title": "IAS 2.1.0 公開",
-        "body": "一人称 Mod を個別に出力できます。F9 で視点を切り替えます。旧防具の照準時の手のずれを修正し、布の衝突処理を改善しました。IAS 起動パックを再生成して配置してください。2.0.5～2.0.9 は直接更新できます。それ以前は新しいインストーラーを使うか、先に 2.0.5 へ更新してください。"
+        "title": "IAS 2.1.1 リリース",
+        "body": "F4 でシェイプキーを調整できます。パネルを開くとカメラが固定され、一部の UI が一時的にずれることがあります。対応する旧 Mod を変換せずに使えるオプションを追加しました。起動パックを再生成し、再配置してください。2.1.0 から直接更新できます。2.0.5～2.0.9 は先に 2.1.0 に更新するか、新しいインストーラーを使用してください。それ以前のバージョンには新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.1.0 출시",
-        "body": "1인칭 모드를 별도로 생성하고 F9로 시점을 전환할 수 있습니다. 구형 방어구의 조준 시 손 위치와 천 충돌 처리를 개선했습니다. IAS 시작 팩을 다시 생성하고 배포하세요. 2.0.5~2.0.9는 바로 업데이트할 수 있습니다. 이전 버전은 새 설치 파일을 사용하거나 먼저 2.0.5로 업데이트하세요."
+        "title": "IAS 2.1.1 출시",
+        "body": "F4에서 셰이프 키를 조절할 수 있습니다. 패널을 열면 카메라가 고정되며 일부 UI가 일시적으로 움직일 수 있습니다. 호환되는 구형 모드를 변환 없이 사용할 수 있는 선택 구성 요소가 추가되었습니다. 시작 팩을 다시 생성하고 배포하세요. 2.1.0은 바로 업데이트할 수 있습니다. 2.0.5~2.0.9는 먼저 2.1.0으로 업데이트하거나 새 설치 파일을 사용하세요. 더 이전 버전은 새 설치 파일이 필요합니다."
       }
     }
   }
