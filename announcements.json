@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261216233607,
+    "sequence": 20261218174609,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.1.1 已发布",
-        "body": "F4 新增形态键调节，打开面板时镜头固定，部分游戏 UI 可能暂时偏移。可在「可选组件」生成老 Mod 免转换幻化组件。请重新生成并部署引导包。2.1.0 可直接更新，2.0.5 至 2.0.9 可先升到 2.1.0，更早版本请下载新安装包。"
+        "title": "IAS 2.1.2 已发布",
+        "body": "改善跑动时右手握枪的位置，修复晶刃匕握持偏移。F4 可开关视角锁定。请重新生成并部署含 RC3.7.24 的引导包。2.1.0 和 2.1.1 可直接更新。2.0.5 至 2.0.9 请先升至 2.1.0 或下载新版安装包，更早版本请下载新版安装包。"
       },
       "en": {
-        "title": "IAS 2.1.1 released",
-        "body": "Adjust shape keys in F4. The camera stays still while the panel is open and some HUD elements may shift temporarily. Export the optional component for compatible legacy mods without conversion. Regenerate and deploy the bootstrap. Update directly from 2.1.0. From 2.0.5–2.0.9, update to 2.1.0 first or use the installer. Earlier versions require the installer."
+        "title": "IAS 2.1.2 released",
+        "body": "Improved right-hand gun alignment while running and corrected the dagger grip. Toggle camera lock in F4. Regenerate and deploy the bootstrap with RC3.7.24. Update directly from 2.1.0 or 2.1.1. From 2.0.5–2.0.9, update to 2.1.0 first or use the new installer. Earlier versions require the new installer."
       },
       "ja": {
-        "title": "IAS 2.1.1 リリース",
-        "body": "F4 でシェイプキーを調整できます。パネルを開くとカメラが固定され、一部の UI が一時的にずれることがあります。対応する旧 Mod を変換せずに使えるオプションを追加しました。起動パックを再生成し、再配置してください。2.1.0 から直接更新できます。2.0.5～2.0.9 は先に 2.1.0 に更新するか、新しいインストーラーを使用してください。それ以前のバージョンには新しいインストーラーが必要です。"
+        "title": "IAS 2.1.2 リリース",
+        "body": "走行中の右手と銃の位置を調整し、短剣の握り位置のずれを修正しました。F4 で視点固定を切り替えられます。RC3.7.24 を含む起動パックを再生成し、再配置してください。2.1.0 と 2.1.1 から直接更新できます。2.0.5～2.0.9 は先に 2.1.0 に更新するか、新しいインストーラーを使用してください。それ以前のバージョンには新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.1.1 출시",
-        "body": "F4에서 셰이프 키를 조절할 수 있습니다. 패널을 열면 카메라가 고정되며 일부 UI가 일시적으로 움직일 수 있습니다. 호환되는 구형 모드를 변환 없이 사용할 수 있는 선택 구성 요소가 추가되었습니다. 시작 팩을 다시 생성하고 배포하세요. 2.1.0은 바로 업데이트할 수 있습니다. 2.0.5~2.0.9는 먼저 2.1.0으로 업데이트하거나 새 설치 파일을 사용하세요. 더 이전 버전은 새 설치 파일이 필요합니다."
+        "title": "IAS 2.1.2 출시",
+        "body": "달릴 때 총을 잡는 오른손 위치를 개선하고 단검을 쥘 때 손이 어긋나는 문제를 수정했습니다. F4에서 시점 고정을 켜고 끌 수 있습니다. RC3.7.24가 포함된 시작 팩을 다시 생성하고 배포하세요. 2.1.0과 2.1.1은 바로 업데이트할 수 있습니다. 2.0.5~2.0.9는 먼저 2.1.0으로 업데이트하거나 새 설치 파일을 사용하세요. 이전 버전은 새 설치 파일이 필요합니다."
       }
     }
   }
