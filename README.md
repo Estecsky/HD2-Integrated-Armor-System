@@ -2,7 +2,26 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.2.0**
+当前版本：**2.2.1**
+
+[2.2.1 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.1/HD2-IAS_2.2.1_Setup_x64.exe) · [2.2.1 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.1/HD2-IAS_2.2.1_Offline_Update.zip)
+
+武器握持与配件
+两种引导包均升级至 RC3.7.27。单手持枪时，空闲手臂会随动作自然摆动。改善走跑时手与握把错位、切枪时配件跟随异常和出舱时手臂姿势异常的问题。瞄准和开火时，枪口会逐步回到原版位置。
+新增对部分新武器和配件的自动识别。游戏资源变化后会重新建立配件缓存。
+
+引导包名称
+引导包文件名和管理器中的默认名称现在随客户端版本更新。保存时自行改名，管理器也会显示对应名称。
+
+安装与更新
+2.2.0 可直接更新至 2.2.1。2.1.0 至 2.1.3 请先升级至 2.2.0，或下载新版安装包。2.0.5 至 2.0.9 可依次经 2.1.0、2.2.0 升级，也可下载新版安装包。2.0.4 及更早版本请下载新版安装包。
+
+更新后请重新生成「IAS 2.2.1 引导包」，在管理器中替换旧引导包，部署后重启游戏。两种引导包只启用一份，使用 MDL 的玩家请同时启用 MDL 3.6。已有 IAS 角色包和独立选装组件可继续使用。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.2.0 历史版本
 
 [2.2.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.0/HD2-IAS_2.2.0_Setup_x64.exe) · [2.2.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.0/HD2-IAS_2.2.0_Offline_Update.zip)
 
@@ -20,9 +39,6 @@ HD2 综合护甲系统的版本更新仓库。
 按是否使用 MDL 重新生成一份引导包，在管理器中替换旧引导包，重新部署并重启游戏。使用 MDL 的玩家请同时启用 MDL 3.6。已有 IAS 角色包无需重新转换。队友幻化为独立选装组件，不需要时可只更新引导包。
 
 2.1.0 至 2.1.3 可直接更新至 2.2.0，包含 2.1.1 线上物理更新版。2.0.x 不支持直接更新。2.0.5 至 2.0.9 可先升到 2.1.0 再更新，或直接下载新版安装包。2.0.4 及更早版本请下载新版安装包。
-
-<details>
-<summary>历史版本与下载</summary>
 
 ## 2.1.3 历史版本
 
