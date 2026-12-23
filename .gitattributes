@@ -48,3 +48,5 @@ updates/2.2.0/20261222235750/delta-from-212.zip filter=lfs diff=lfs merge=lfs -t
 updates/2.2.0/20261222235750/delta-from-211online.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.2.0/20261222235750/delta-from-211.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.2.0/20261222235750/delta-from-210.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.2.1/20261223182915/full.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.2.1/20261223182915/delta-from-220.zip filter=lfs diff=lfs merge=lfs -text
