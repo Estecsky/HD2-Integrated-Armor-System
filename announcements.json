@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261223182915,
+    "sequence": 20261225201021,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.2.1 已发布",
-        "body": "改善单手持枪、走跑握持和切枪时的配件跟随，新增部分武器及配件自动识别。引导包名称随客户端版本更新。请重新生成一份 RC3.7.27 引导包，替换旧包，部署后重启游戏。2.2.0 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次升至 2.1.0、2.2.0。旧版也可直接下载新版安装包，2.0.4 及更早版本请使用新安装包。"
+        "title": "IAS 2.2.2 已发布",
+        "body": "改善移动时头部、身体和衣物错位、跟随滞后的问题。请重新生成一份 RC3.7.28 引导包，替换旧包，部署后重启游戏。2.2.0 和 2.2.1 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次升至 2.1.0、2.2.0。旧版也可直接下载新版安装包，2.0.4 及更早版本请使用新安装包。"
       },
       "en": {
-        "title": "IAS 2.2.1 is available",
-        "body": "Improved one-handed grip, running poses and attachment tracking during weapon switches. Added automatic detection for some new weapons and attachments. Boot pack names now match the client version. Generate one RC3.7.27 boot pack, replace the old one, deploy and restart the game. Update directly from 2.2.0. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, update through 2.1.0 and 2.2.0. You can also use the new installer, which is required for 2.0.4 and earlier."
+        "title": "IAS 2.2.2 is available",
+        "body": "Improved head, body and clothing alignment during movement. Generate one RC3.7.28 boot pack, replace the old one, deploy and restart the game. Update directly from 2.2.0 or 2.2.1. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, update through 2.1.0 and 2.2.0. You can also use the new installer, which is required for 2.0.4 and earlier."
       },
       "ja": {
-        "title": "IAS 2.2.1 を公開しました",
-        "body": "片手での銃の持ち方、移動中の姿勢、武器切り替え時のアタッチメントの追従を改善しました。一部の新武器とアタッチメントを自動認識します。起動パック名はクライアントのバージョンに合わせて変わります。RC3.7.27 起動パックを一つ再生成し、旧パックと差し替えて配置した後、ゲームを再起動してください。2.2.0 から直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
+        "title": "IAS 2.2.2 を公開しました",
+        "body": "移動時に頭部、身体、衣装の位置がずれたり、追従が遅れたりする問題を改善しました。RC3.7.28 起動パックを一つ再生成し、旧パックと差し替えて配置した後、ゲームを再起動してください。2.2.0 と 2.2.1 から直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.2.1 출시",
-        "body": "한 손으로 총을 잡는 자세, 이동 중 무기 파지 및 무기 전환 시 부착물 추적을 개선했습니다. 일부 신규 무기와 부착물을 자동으로 인식합니다. 부트 팩 이름에 클라이언트 버전이 표시됩니다. RC3.7.27 부트 팩 하나를 다시 생성해 기존 팩을 교체하고 배포한 뒤 게임을 재시작하세요. 2.2.0은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 파일을 사용해도 됩니다. 2.0.4 이하는 새 설치 파일이 필요합니다."
+        "title": "IAS 2.2.2 출시",
+        "body": "이동할 때 머리, 몸, 의상의 위치가 어긋나거나 움직임이 늦어지는 문제를 개선했습니다. RC3.7.28 부트 팩 하나를 다시 생성해 기존 팩을 교체하고 배포한 뒤 게임을 재시작하세요. 2.2.0과 2.2.1은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 파일을 사용해도 됩니다. 2.0.4 이하는 새 설치 파일이 필요합니다."
       }
     }
   }

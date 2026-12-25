@@ -2,7 +2,23 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.2.1**
+当前版本：**2.2.2**
+
+[2.2.2 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.2/HD2-IAS_2.2.2_Setup_x64.exe) · [2.2.2 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.2/HD2-IAS_2.2.2_Offline_Update.zip)
+
+角色姿态同步
+两种引导包的物理解算器均升级至 RC3.7.28。头部、身体和衣物现在共用同一帧的角色位置、朝向和挂点数据，改善移动时部件错位和跟随滞后。
+个别部件读写异常时，系统会单独重试一次。即使重试失败，其他部件仍会继续同步，后续帧也会正常处理。
+
+安装与更新
+2.2.0 和 2.2.1 可直接更新至 2.2.2。2.1.0 至 2.1.3 请先升级至 2.2.0，或下载新版安装包。2.0.5 至 2.0.9 可依次经 2.1.0、2.2.0 升级，也可下载新版安装包。2.0.4 及更早版本请下载新版安装包。
+
+更新后请重新生成「IAS 2.2.2 引导包」，在管理器中替换旧引导包，部署后重启游戏。两种引导包只启用一份，使用 MDL 的玩家请同时启用 MDL 3.6。已有 IAS 角色包和独立选装组件可继续使用。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.2.1 历史版本
 
 [2.2.1 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.1/HD2-IAS_2.2.1_Setup_x64.exe) · [2.2.1 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.2.1/HD2-IAS_2.2.1_Offline_Update.zip)
 
@@ -17,9 +33,6 @@ HD2 综合护甲系统的版本更新仓库。
 2.2.0 可直接更新至 2.2.1。2.1.0 至 2.1.3 请先升级至 2.2.0，或下载新版安装包。2.0.5 至 2.0.9 可依次经 2.1.0、2.2.0 升级，也可下载新版安装包。2.0.4 及更早版本请下载新版安装包。
 
 更新后请重新生成「IAS 2.2.1 引导包」，在管理器中替换旧引导包，部署后重启游戏。两种引导包只启用一份，使用 MDL 的玩家请同时启用 MDL 3.6。已有 IAS 角色包和独立选装组件可继续使用。
-
-<details>
-<summary>历史版本与下载</summary>
 
 ## 2.2.0 历史版本
 
