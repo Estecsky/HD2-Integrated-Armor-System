@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261225201021,
+    "sequence": 20261231221044,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.2.2 已发布",
-        "body": "改善移动时头部、身体和衣物错位、跟随滞后的问题。请重新生成一份 RC3.7.28 引导包，替换旧包，部署后重启游戏。2.2.0 和 2.2.1 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次升至 2.1.0、2.2.0。旧版也可直接下载新版安装包，2.0.4 及更早版本请使用新安装包。"
+        "title": "IAS 2.3.0 已发布",
+        "body": "F4 新增装备挂点和性能设置，支持分别调整两类支援武器。改善移动瞄准时的握持和部件跟随。请重新生成一份 RC3.7.30 引导包，替换旧包并部署，重启游戏。2.2.0 至 2.2.2 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次经 2.1.0、2.2.0 升级。旧版也可下载新版安装包，2.0.4 及更早版本请使用新安装包。"
       },
       "en": {
-        "title": "IAS 2.2.2 is available",
-        "body": "Improved head, body and clothing alignment during movement. Generate one RC3.7.28 boot pack, replace the old one, deploy and restart the game. Update directly from 2.2.0 or 2.2.1. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, update through 2.1.0 and 2.2.0. You can also use the new installer, which is required for 2.0.4 and earlier."
+        "title": "IAS 2.3.0 is available",
+        "body": "F4 now has performance settings and nine equipment mounts, including two separate support weapon slots. Grip and part tracking while moving and aiming have improved. Generate one RC3.7.30 boot pack, replace the old pack, deploy and restart the game. Update directly from 2.2.0–2.2.2. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, go through 2.1.0 and 2.2.0. You can also use the new installer. It is required for 2.0.4 and earlier."
       },
       "ja": {
-        "title": "IAS 2.2.2 を公開しました",
-        "body": "移動時に頭部、身体、衣装の位置がずれたり、追従が遅れたりする問題を改善しました。RC3.7.28 起動パックを一つ再生成し、旧パックと差し替えて配置した後、ゲームを再起動してください。2.2.0 と 2.2.1 から直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
+        "title": "IAS 2.3.0 を公開しました",
+        "body": "F4 に装備位置とパフォーマンスの設定を追加しました。支援武器の 2 種類の装備位置を個別に調整できます。移動しながら照準を合わせた際の握りとパーツの追従を改善しました。RC3.7.30 の起動パックを 1 つ再生成し、旧パックと差し替えて配置した後、ゲームを再起動してください。2.2.0～2.2.2 から直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.2.2 출시",
-        "body": "이동할 때 머리, 몸, 의상의 위치가 어긋나거나 움직임이 늦어지는 문제를 개선했습니다. RC3.7.28 부트 팩 하나를 다시 생성해 기존 팩을 교체하고 배포한 뒤 게임을 재시작하세요. 2.2.0과 2.2.1은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 파일을 사용해도 됩니다. 2.0.4 이하는 새 설치 파일이 필요합니다."
+        "title": "IAS 2.3.0 출시",
+        "body": "F4에 장비 위치와 성능 설정을 추가했습니다. 두 종류의 지원 무기 위치를 따로 조정할 수 있습니다. 이동하며 조준할 때 손과 장비가 어긋나는 현상을 개선했습니다. RC3.7.30 부트 팩 하나를 다시 생성해 기존 팩을 교체하고 배포한 뒤 게임을 재시작하세요. 2.2.0~2.2.2는 바로 업데이트할 수 있습니다. 2.1.x는 먼저 2.2.0으로, 2.0.5~2.0.9는 2.1.0과 2.2.0을 거쳐 업데이트하세요. 새 설치 파일도 사용할 수 있습니다. 2.0.4 이하는 새 설치 파일이 필요합니다."
       }
     }
   }
