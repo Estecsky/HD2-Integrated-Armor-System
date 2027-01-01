@@ -2,7 +2,36 @@
 
 HD2 综合护甲系统的版本更新仓库。
 
-当前版本：**2.3.0**
+当前版本：**2.3.1**
+
+[2.3.1 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.3.1/HD2-IAS_2.3.1_Setup_x64.exe) · [2.3.1 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.3.1/HD2-IAS_2.3.1_Offline_Update.zip)
+
+角色换装兼容性
+部分角色 Mod 的自定义脚本在换装时漏传了 IAS 2.3.0 新增的模型交接信息，导致新旧角色重叠显示。IAS 引导包已重新适配这类脚本，无需修改或重新转换角色 Mod，也无需关闭随从。
+
+武器握持
+改善跑动时手掌偏离握把的问题。使用游戏原生第一人称开镜时，按角色模型的左右手握点调整手掌位置。F4「性能」中新增独立的「武器握持修正」开关，默认开启，与腕指校准分开保存。
+
+性能设置
+精简 F4 性能预设，保留「原始」「性能」「极致性能」「轻量动作」和「自定义」。原「均衡」并入「性能」，两个固定降频预设并入「轻量动作」。移除位置跟随选项，角色位置和带手臂的部件保持逐帧更新。
+
+新增「物理频率上限」滑条，可将本机角色的附加物理频率上限设为 15 至 60 Hz，松开鼠标后自动保存。实际频率不会超过模型原有频率。选择「按预设」可恢复当前档位的默认设置。队友物理仍单独设置。
+
+舰桥移动
+调整角色移动防抖的时机，改善舰桥上移动时发丝、衣物等边缘的清晰度。
+
+安装与更新
+2.2.0 至 2.2.2 和 2.3.0 可直接更新至 2.3.1。
+2.1.0 至 2.1.3 请先升级至 2.2.0，或下载新版安装包。
+2.0.5 至 2.0.9 可依次经 2.1.0、2.2.0 升级，也可下载新版安装包。
+2.0.4 及更早版本请下载新版安装包。
+
+更新后请重新生成「IAS 2.3.1 引导包」，在管理器中替换旧引导包，部署后重启游戏。两种引导包只启用一份，使用 MDL 的玩家请同时启用 MDL 3.6。已有角色和选装组件可继续使用。
+
+<details>
+<summary>历史版本与下载</summary>
+
+## 2.3.0 历史版本
 
 [2.3.0 安装包（EXE）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.3.0/HD2-IAS_2.3.0_Setup_x64.exe) · [2.3.0 离线更新包（ZIP）](https://github.com/Estecsky/HD2-Integrated-Armor-System/releases/download/V2.3.0/HD2-IAS_2.3.0_Offline_Update.zip)
 
@@ -344,6 +373,8 @@ DLSS5 是可选的注入式组件。需要时在「DLSS 管理」安装，并按
 [历次更新日志](UPDATE_HISTORY.txt)
 
 特别鸣谢：MDL作者提供的系统生效方案
+
+</details>
 
 </details>
 

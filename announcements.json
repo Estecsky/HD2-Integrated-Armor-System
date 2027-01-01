@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20261231221044,
+    "sequence": 20270102025501,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.3.0 已发布",
-        "body": "F4 新增装备挂点和性能设置，支持分别调整两类支援武器。改善移动瞄准时的握持和部件跟随。请重新生成一份 RC3.7.30 引导包，替换旧包并部署，重启游戏。2.2.0 至 2.2.2 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次经 2.1.0、2.2.0 升级。旧版也可下载新版安装包，2.0.4 及更早版本请使用新安装包。"
+        "title": "IAS 2.3.1 已发布",
+        "body": "适配部分角色 Mod 的换装脚本，解决新旧角色重叠。改善武器握持，F4 新增握持修正开关和物理频率上限。请重新生成一份 IAS 2.3.1 引导包，替换旧包并部署后重启游戏。2.2.0 至 2.2.2 和 2.3.0 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次经 2.1.0、2.2.0 升级。旧版也可使用新安装包，2.0.4 及更早版本请用新安装包。"
       },
       "en": {
-        "title": "IAS 2.3.0 is available",
-        "body": "F4 now has performance settings and nine equipment mounts, including two separate support weapon slots. Grip and part tracking while moving and aiming have improved. Generate one RC3.7.30 boot pack, replace the old pack, deploy and restart the game. Update directly from 2.2.0–2.2.2. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, go through 2.1.0 and 2.2.0. You can also use the new installer. It is required for 2.0.4 and earlier."
+        "title": "IAS 2.3.1 is available",
+        "body": "Fixes overlapping models when switching outfits with custom scripts and improves weapon grip. F4 adds a grip correction toggle and a physics rate limit. Generate one IAS 2.3.1 boot pack, replace the old pack, deploy and restart. Update directly from 2.2.0–2.2.2 or 2.3.0. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, go through 2.1.0 and 2.2.0. You can also use the new installer. It is required for 2.0.4 and earlier."
       },
       "ja": {
-        "title": "IAS 2.3.0 を公開しました",
-        "body": "F4 に装備位置とパフォーマンスの設定を追加しました。支援武器の 2 種類の装備位置を個別に調整できます。移動しながら照準を合わせた際の握りとパーツの追従を改善しました。RC3.7.30 の起動パックを 1 つ再生成し、旧パックと差し替えて配置した後、ゲームを再起動してください。2.2.0～2.2.2 から直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
+        "title": "IAS 2.3.1 を公開しました",
+        "body": "一部の Mod で着替えた際にモデルが重なる問題を修正し、武器の握りを改善しました。F4 に握り補正の切り替えと物理演算の頻度上限を追加しました。IAS 2.3.1 の起動パックを 1 つ生成し、旧版と差し替えて配置後、ゲームを再起動してください。2.2.0～2.2.2 と 2.3.0 は直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.3.0 출시",
-        "body": "F4에 장비 위치와 성능 설정을 추가했습니다. 두 종류의 지원 무기 위치를 따로 조정할 수 있습니다. 이동하며 조준할 때 손과 장비가 어긋나는 현상을 개선했습니다. RC3.7.30 부트 팩 하나를 다시 생성해 기존 팩을 교체하고 배포한 뒤 게임을 재시작하세요. 2.2.0~2.2.2는 바로 업데이트할 수 있습니다. 2.1.x는 먼저 2.2.0으로, 2.0.5~2.0.9는 2.1.0과 2.2.0을 거쳐 업데이트하세요. 새 설치 파일도 사용할 수 있습니다. 2.0.4 이하는 새 설치 파일이 필요합니다."
+        "title": "IAS 2.3.1 출시",
+        "body": "일부 모드에서 외형을 바꿀 때 캐릭터가 겹치는 문제를 수정하고 무기 파지 자세를 개선했습니다. F4에 무기 파지 보정 스위치와 물리 연산 빈도 상한을 추가했습니다. IAS 2.3.1 부트 팩 하나를 생성해 기존 팩을 교체하고 배포한 뒤 게임을 다시 시작하세요. 2.2.0~2.2.2와 2.3.0은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 프로그램도 사용할 수 있습니다. 2.0.4 이하는 새 설치 프로그램이 필요합니다."
       }
     }
   }
