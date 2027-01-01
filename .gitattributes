@@ -57,3 +57,8 @@ updates/2.3.0/20261231221044/full.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.3.0/20261231221044/delta-from-220.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.3.0/20261231221044/delta-from-221.zip filter=lfs diff=lfs merge=lfs -text
 updates/2.3.0/20261231221044/delta-from-222.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.3.1/20270102025501/full.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.3.1/20270102025501/delta-from-220.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.3.1/20270102025501/delta-from-221.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.3.1/20270102025501/delta-from-222.zip filter=lfs diff=lfs merge=lfs -text
+updates/2.3.1/20270102025501/delta-from-230.zip filter=lfs diff=lfs merge=lfs -text
