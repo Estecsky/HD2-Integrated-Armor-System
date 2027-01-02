@@ -1,23 +1,23 @@
 {
   "schema": "HD2Announcements1",
   "latest": {
-    "sequence": 20270102025501,
+    "sequence": 20270103004346,
     "languages": {
       "zh-CN": {
-        "title": "IAS 2.3.1 已发布",
-        "body": "适配部分角色 Mod 的换装脚本，解决新旧角色重叠。改善武器握持，F4 新增握持修正开关和物理频率上限。请重新生成一份 IAS 2.3.1 引导包，替换旧包并部署后重启游戏。2.2.0 至 2.2.2 和 2.3.0 可直接更新。2.1.x 请先升至 2.2.0，2.0.5 至 2.0.9 请依次经 2.1.0、2.2.0 升级。旧版也可使用新安装包，2.0.4 及更早版本请用新安装包。"
+        "title": "IAS 2.3.2 已发布",
+        "body": "新增独立 Mod 贴图压缩，可将勾选的可选组件合成一个包。改善武器握持和部分服装闪烁，修复面板文字缺失。请按是否启用 MDL 生成对应的 IAS 2.3.2 引导包，只启用一份，替换旧包并部署后重启游戏。2.2.0 至 2.2.2、2.3.0 和 2.3.1 可直接更新。2.1.x 先升至 2.2.0，2.0.5 至 2.0.9 依次经 2.1.0、2.2.0 升级。旧版也可用新安装包，2.0.4 及更早版本请用新安装包。"
       },
       "en": {
-        "title": "IAS 2.3.1 is available",
-        "body": "Fixes overlapping models when switching outfits with custom scripts and improves weapon grip. F4 adds a grip correction toggle and a physics rate limit. Generate one IAS 2.3.1 boot pack, replace the old pack, deploy and restart. Update directly from 2.2.0–2.2.2 or 2.3.0. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, go through 2.1.0 and 2.2.0. You can also use the new installer. It is required for 2.0.4 and earlier."
+        "title": "IAS 2.3.2 is available",
+        "body": "Compress mod textures independently and bundle selected add-ons in one ZIP. Improves weapon grip, reduces flicker on some outfits and fixes missing panel text. Generate just one IAS 2.3.2 boot pack matching your MDL setup, replace the old pack, deploy and restart the game. Update directly from 2.2.0–2.2.2, 2.3.0 or 2.3.1. From 2.1.x, update to 2.2.0 first. From 2.0.5–2.0.9, go through 2.1.0 and 2.2.0. You can also use the new installer. It is required for 2.0.4 and earlier."
       },
       "ja": {
-        "title": "IAS 2.3.1 を公開しました",
-        "body": "一部の Mod で着替えた際にモデルが重なる問題を修正し、武器の握りを改善しました。F4 に握り補正の切り替えと物理演算の頻度上限を追加しました。IAS 2.3.1 の起動パックを 1 つ生成し、旧版と差し替えて配置後、ゲームを再起動してください。2.2.0～2.2.2 と 2.3.0 は直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
+        "title": "IAS 2.3.2 を公開しました",
+        "body": "Mod のテクスチャを単独で圧縮でき、選択した追加機能を 1 つの ZIP にまとめられます。武器の握りと一部衣装のちらつきを改善し、パネルの文字が消える問題を修正しました。MDL の使用状況に合う IAS 2.3.2 起動パックを 1 つだけ生成し、旧版と差し替えて配置後、ゲームを再起動してください。2.2.0～2.2.2、2.3.0、2.3.1 は直接更新できます。2.1.x は 2.2.0 を、2.0.5～2.0.9 は 2.1.0 と 2.2.0 を順に経由してください。新しいインストーラーも使えます。2.0.4 以前は新しいインストーラーが必要です。"
       },
       "ko": {
-        "title": "IAS 2.3.1 출시",
-        "body": "일부 모드에서 외형을 바꿀 때 캐릭터가 겹치는 문제를 수정하고 무기 파지 자세를 개선했습니다. F4에 무기 파지 보정 스위치와 물리 연산 빈도 상한을 추가했습니다. IAS 2.3.1 부트 팩 하나를 생성해 기존 팩을 교체하고 배포한 뒤 게임을 다시 시작하세요. 2.2.0~2.2.2와 2.3.0은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 프로그램도 사용할 수 있습니다. 2.0.4 이하는 새 설치 프로그램이 필요합니다."
+        "title": "IAS 2.3.2 출시",
+        "body": "모드 텍스처를 따로 압축하고 선택한 추가 기능을 ZIP 하나로 묶을 수 있습니다. 무기 파지와 일부 의상의 깜박임을 개선하고 패널 글자가 사라지는 문제를 수정했습니다. MDL 사용 여부에 맞는 IAS 2.3.2 부트 팩 하나만 생성해 기존 팩을 교체하고 배포한 뒤 게임을 다시 시작하세요. 2.2.0~2.2.2, 2.3.0 및 2.3.1은 바로 업데이트할 수 있습니다. 2.1.x는 2.2.0을, 2.0.5~2.0.9는 2.1.0과 2.2.0을 순서대로 거치세요. 새 설치 프로그램도 사용할 수 있습니다. 2.0.4 이하는 새 설치 프로그램이 필요합니다."
       }
     }
   }
